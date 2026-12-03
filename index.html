@@ -499,7 +499,17 @@ footer {font-size:.875rem}
  .nav {gap:14px}
  nav {gap:14px}
 }
+.brand-logo {
+  display: block;
+  width: 210px;
+  height: auto;
+}
 
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 160px;
+  }
+}
 </style>
 <script defer src="analytics-consent.js"></script>
 </head>
@@ -507,7 +517,7 @@ footer {font-size:.875rem}
 <!-- Texte hier oder in content/de.json bearbeiten. Zusammengehörige Dateien gemeinsam übernehmen. -->
 <a class="skip-link" href="#main">Zum Inhalt springen</a>
 <header><div class="wrap nav">
-<a class="brand" href="#start" aria-label="FORIVA">FORIVA<i>.</i></a>
+<a class="brand" href="#start" aria-label="FORIVA"><img class="brand-logo" src="assets/logo-foriva.png" alt="Foriva"></a>
 <nav aria-label="Hauptnavigation"><a href="#leistungen" data-foriva-field="nav_services">Leistungen</a><a href="#fuer-wen" data-foriva-field="nav_audience">Für wen</a><a href="#profil" data-foriva-field="nav_profile">Profil</a><a href="#kontakt" data-foriva-field="nav_contact">Kontakt</a></nav>
 <div class="lang-switch" aria-label="Sprachauswahl"><a href="index.html" lang="de" aria-current="page">DE</a> | <a href="fr.html" lang="fr">FR</a></div>
 </div></header>
