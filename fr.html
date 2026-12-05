@@ -5,8 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Soutien concret aux fournisseurs d’énergie, producteurs d’électricité, associations et institutions publiques. Michael Imhof, français et allemand.">
 <meta name="theme-color" content="#153746">
-<title>FORIVA | Faire avancer vos projets énergétiques</title>
+<title>FORIVA | Faire avancer vos projets énergétiques</title> 
 <style>
+.wallis-banner img {
+  display: block;
+  width: 95%;
+  height: 220px;
+  margin: 0;
+  object-fit: cover;
+  object-position: center 56%;
+}
+@media (max-width: 760px) {
+  .wallis-banner img {
+    height: 160px;
+  }
+}
     :root {
       --navy: #153746;
       --deep: #102a37;
@@ -116,7 +129,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(38px, 5.2vw, 67px);
+      .hero h1 {font-size:clamp(36px,4.6vw,60px)}
       line-height: 1.12;
       letter-spacing: -.045em;
       font-weight: 650;
@@ -443,9 +456,9 @@ nav a, .lang-switch {font-size: .875rem}
 nav {flex-wrap:wrap; gap:22px}
 .eyebrow, .section-tag {font-size:.8125rem; color:#31686b}
 [data-foriva-field] {white-space:pre-line}
-.hero-grid {padding-top:64px; padding-bottom:72px; min-height:590px}
-.hero h1 {font-size:clamp(38px,4.8vw,61px)}
-.hero p {font-size:1.125rem}
+.hero-grid {padding-top:-8px; padding-bottom:72px; min-height:400px}
+.hero h1 {font-size:clamp(11px,2.4vw,21px)}
+.hero p {font-size:1rem}
 .hero .hero-support {font-size:1rem; color:#36545e; margin:24px 0 0}
 .hero-visual {position:relative; min-height:350px; border-radius:12px; overflow:hidden; background:#dae8e8}
 .hero-visual img {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:12px}
@@ -471,37 +484,45 @@ footer {font-size:.875rem}
  .nav {gap:16px; align-items:center}
  nav {order:3; width:100%; gap:18px}
  .lang-switch {margin-left:auto}
- .hero-grid {padding-top:46px; padding-bottom:48px}
+ .hero-grid {padding-top:12px; padding-bottom:48px}
  .hero-visual {min-height:240px}
  .hero-visual svg {height:240px}
  .audience-grid, .approach-grid {grid-template-columns:1fr; gap:24px}
  section {padding:64px 0}
- .hero h1 {font-size:clamp(35px,9vw,53px)}
+ .hero h1 {font-size:clamp(17.5px,4.5vw,26.5px)}
  .contact-details a {font-size:1rem}
 }
 
 /* Fotos von Michael Imhof */
-.hero-visual {min-height:0; min-width:0; width:100%; aspect-ratio:1.45; background:#e8eeeb}
-.hero-visual img {position:static; width:100%; height:100%; aspect-ratio:1.45; object-fit:cover; object-position:center; border-radius:12px}
+.hero-visual {min-height:0; min-width:0; width:90%; aspect-ratio:1.6; background:#e8eeeb}
+.hero-visual img {position:static; width:100%; height:100%; aspect-ratio:1.6; object-fit:cover; object-position:center; border-radius:12px}
 .landscape-band {margin:0; padding:0 0 72px}
-.landscape-band img {display:block; width:100%; height:420px; object-fit:cover; object-position:center 56%; border-radius:12px}
+.landscape-band img {display:block; width:100%; height:360px; object-fit:cover; object-position:center 56%; border-radius:12px}
 .audience-photo {margin:28px 0 42px}
 .audience-photo img {display:block; width:100%; height:320px; object-fit:cover; object-position:center 62%; border-radius:12px}
 .profile-photo {margin:30px 0 0}
 .profile-photo img {display:block; width:100%; height:auto; max-height:510px; aspect-ratio:3/4; object-fit:cover; border-radius:12px}
 .eyebrow, .section-tag, .service .num {font-size:.875rem}
 @media(max-width:760px){
- .hero-visual {min-height:0; width:100%; aspect-ratio:1.45}
- .hero-visual img {height:auto; aspect-ratio:1.45}
+ .hero-visual {min-height:0; width:100%; aspect-ratio:1.6}
+ .hero-visual img {height:auto; aspect-ratio:1.6}
  .landscape-band {padding-bottom:44px}
  .landscape-band img, .audience-photo img {height:230px}
  .profile-photo img {max-height:420px; aspect-ratio:4/3; object-position:center 65%}
  .nav {gap:14px}
  nav {gap:14px}
 }
+.brand-logo {
+  display: block;
+  width: 170px;
+  height: auto;
+}
 
-.logo img { width:180px; max-width:100%; height:auto; display:block; }
-@media(max-width:760px){ .logo img { width:140px; } }
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 160px;
+  }
+}
 </style>
 <script defer src="analytics-consent.js"></script>
 </head>
@@ -509,16 +530,21 @@ footer {font-size:.875rem}
 <!-- Texte hier oder in content/fr.json bearbeiten. Zusammengehörige Dateien gemeinsam übernehmen. -->
 <a class="skip-link" href="#main">Aller au contenu</a>
 <header><div class="wrap nav">
-<a class="logo" href="#start" aria-label="FORIVA – Accueil"><img src="assets/logo-foriva.png" alt="Foriva GmbH"></a>
+<a class="brand" href="#start" aria-label="FORIVA"><img class="brand-logo" src="assets/logo-foriva-fr.png" alt="Foriva"></a>
 <nav aria-label="Navigation principale"><a href="#leistungen" data-foriva-field="nav_services">Prestations</a><a href="#fuer-wen" data-foriva-field="nav_audience">Clients</a><a href="#profil" data-foriva-field="nav_profile">Profil</a><a href="#kontakt" data-foriva-field="nav_contact">Contact</a></nav>
 <div class="lang-switch" aria-label="Choix de langue"><a href="index.html" lang="de">DE</a> | <a href="fr.html" lang="fr" aria-current="page">FR</a></div>
 </div></header>
+<div class="wallis-banner">
+  <div class="wrap">
+    <img src="wallis.jpg" alt="Lac de montagne dans les Alpes valaisannes">
+  </div>
+</div>
 <main id="main">
 <div class="hero" id="start"><div class="wrap hero-grid">
 <div><div class="eyebrow" data-foriva-field="eyebrow">L’expertise énergétique en action.</div><h1 data-foriva-field="headline">Faire avancer vos
 projets énergétiques.</h1><p data-foriva-field="intro">Foriva accompagne les fournisseurs d’énergie, les producteurs d’électricité, les associations et les institutions publiques dans des missions exigeantes. J’apporte mon expérience, travaille avec vos équipes et complète leurs compétences pour leur permettre de poursuivre leurs activités de manière autonome.</p>
 <a class="cta" href="#kontakt" data-foriva-field="cta">Parlons de votre projet</a></div>
-<div class="hero-visual"><img src="assets/wegweiser-fr.png" alt="Panneaux indiquant les prestations de Foriva et Foriva 2026 dans un paysage alpin automnal" width="1511" height="1041" fetchpriority="high"></div>
+<div class="hero-visual"><img src="assets/wegweiser-fr.png" alt="Panneau indicateur des prestations de Foriva dans un paysage alpin automnal" width="1511" height="1041" fetchpriority="high"></div>
 </div></div>
 <section id="leistungen"><div class="wrap"><div class="section-tag" data-foriva-field="services_tag">Notre contribution</div><h2 data-foriva-field="services_title">Apporter de l’expérience.
 Concrétiser les projets.</h2><p class="intro" data-foriva-field="services_intro">Nous travaillons directement avec votre direction et vos collaborateurs sur des tâches concrètes. Notre contribution associe connaissance du secteur, compréhension des enjeux de l’entreprise et expérience de la collaboration avec les parties prenantes.</p><div class="services"><article class="service"><span class="num" data-foriva-field="service1_label">Mise en œuvre</span><h3 data-foriva-field="service1_title">Faire avancer les projets</h3><p data-foriva-field="service1_text">Prendre en charge des travaux définis, coordonner les intervenants et mettre en œuvre les mesures décidées avec vos équipes. Nous apportons la capacité supplémentaire nécessaire pour faire progresser vos projets au quotidien.</p></article>
@@ -527,7 +553,7 @@ Concrétiser les projets.</h2><p class="intro" data-foriva-field="services_intro
 <article class="service"><span class="num" data-foriva-field="service4_label">Renfort temporaire</span><h3 data-foriva-field="service4_title">Assurer la continuité</h3><p data-foriva-field="service4_text">Participer aux travaux opérationnels lors d’une surcharge, d’une absence, d’un congé prolongé ou de nouvelles tâches. Nous épaulons les responsables en place et contribuons à la continuité des activités et des projets.</p></article>
 <article class="service"><span class="num" data-foriva-field="service5_label">Transmission des connaissances</span><h3 data-foriva-field="service5_title">Développer les compétences</h3><p data-foriva-field="service5_text">Transmettre les connaissances à partir de tâches réelles, accompagner la prise en main et former les collaborateurs. Nous documentons les méthodes et préparons la poursuite autonome des activités.</p></article>
 <article class="service"><span class="num" data-foriva-field="service6_label">Branche et secteur public</span><h3 data-foriva-field="service6_title">Faire progresser les travaux communs</h3><p data-foriva-field="service6_text">Soutenir les associations et les institutions publiques dans leurs projets, groupes de travail et initiatives énergétiques. Nous préparons les bases de travail, coordonnons les intervenants et contribuons à la mise en œuvre.</p></article></div></div></section>
-<div class="landscape-band"><div class="wrap"><img src="wallis.jpg" alt="Glacier, lac de montagne et paysage alpin" width="2048" height="1336" loading="lazy" decoding="async"></div></div>
+<div class="landscape-band"><div class="wrap"><img src="assets/gletscher.jpg" alt="Glacier, lac de montagne et paysage alpin" width="2048" height="1336" loading="lazy" decoding="async"></div></div>
 <section class="audience" id="fuer-wen"><div class="wrap"><div class="section-tag" data-foriva-field="audience_tag">Nos interlocuteurs</div><h2 data-foriva-field="audience_title">Proches du secteur.
 Une vision d’ensemble.</h2><figure class="audience-photo"><img src="assets/bergsee.jpg" alt="Lac de montagne dans un paysage alpin ouvert" width="2048" height="1254" loading="lazy" decoding="async"></figure><div class="audience-grid"><article><h3 data-foriva-field="audience1_title">Fournisseurs d’énergie et producteurs d’électricité</h3><p data-foriva-field="audience1_text">Sociétés de production, services industriels et autres fournisseurs : soutien aux projets de production, à la gestion énergétique, à la commercialisation et aux nouvelles tâches opérationnelles.</p></article>
 <article><h3 data-foriva-field="audience2_title">Associations et organisations de branche</h3><p data-foriva-field="audience2_text">Accompagner les projets et groupes de travail, coordonner la collaboration et soutenir les membres par des outils pratiques et des formations.</p></article>
@@ -548,4 +574,4 @@ Collaboration en français et en allemand</p></div></div></section>
 </main>
 <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> FORIVA · Michael Imhof</span><span><span data-foriva-field="footer_text">Un appui concret aux acteurs de l’électricité et aux institutions publiques</span> · <a href="mailto:info@foriva.ch?subject=Informations%20FORIVA" data-foriva-field="legal_link">Informations complémentaires sur demande</a></span></div><div class="wrap" style="padding-top:12px;padding-bottom:16px;font-size:14px"><a href="confidentialite.html" style="color:inherit;text-decoration:underline">Politique de confidentialité</a></div></footer>
 <script src="cms-content.js" data-lang="fr"></script>
-</body></html
+</body></html>
