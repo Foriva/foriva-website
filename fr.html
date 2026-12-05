@@ -484,7 +484,7 @@ footer {font-size:.875rem}
 .hero-visual {min-height:0; min-width:0; width:100%; aspect-ratio:1.45; background:#e8eeeb}
 .hero-visual img {position:static; width:100%; height:100%; aspect-ratio:1.45; object-fit:cover; object-position:center; border-radius:12px}
 .landscape-band {margin:0; padding:0 0 72px}
-.landscape-band img {display:block; width:100%; height:360px; object-fit:cover; object-position:center 56%; border-radius:12px}
+.landscape-band img {display:block; width:100%; height:420px; object-fit:cover; object-position:center 56%; border-radius:12px}
 .audience-photo {margin:28px 0 42px}
 .audience-photo img {display:block; width:100%; height:320px; object-fit:cover; object-position:center 62%; border-radius:12px}
 .profile-photo {margin:30px 0 0}
@@ -500,6 +500,8 @@ footer {font-size:.875rem}
  nav {gap:14px}
 }
 
+.logo img { width:180px; max-width:100%; height:auto; display:block; }
+@media(max-width:760px){ .logo img { width:140px; } }
 </style>
 <script defer src="analytics-consent.js"></script>
 </head>
@@ -507,9 +509,9 @@ footer {font-size:.875rem}
 <!-- Texte hier oder in content/fr.json bearbeiten. Zusammengehörige Dateien gemeinsam übernehmen. -->
 <a class="skip-link" href="#main">Aller au contenu</a>
 <header><div class="wrap nav">
-<a class="brand" href="#start" aria-label="FORIVA">FORIVA<i>.</i></a>
-<nav aria-label="Navigation principale"><a href="#leistungen" data-foriva-field="nav_services">Prestations</a><a href="#fuer-wen" data-foriva-field="nav_audience">Pour qui</a><a href="#profil" data-foriva-field="nav_profile">Profil</a><a href="#kontakt" data-foriva-field="nav_contact">Contact</a></nav>
-<div class="lang-switch" aria-label="Choix de langue"><a href="/index.html" lang="de">DE</a> | <a href="fr.html" lang="fr" aria-current="page">FR</a></div>
+<a class="logo" href="#start" aria-label="FORIVA – Accueil"><img src="assets/logo-foriva.png" alt="Foriva GmbH"></a>
+<nav aria-label="Navigation principale"><a href="#leistungen" data-foriva-field="nav_services">Prestations</a><a href="#fuer-wen" data-foriva-field="nav_audience">Clients</a><a href="#profil" data-foriva-field="nav_profile">Profil</a><a href="#kontakt" data-foriva-field="nav_contact">Contact</a></nav>
+<div class="lang-switch" aria-label="Choix de langue"><a href="index.html" lang="de">DE</a> | <a href="fr.html" lang="fr" aria-current="page">FR</a></div>
 </div></header>
 <main id="main">
 <div class="hero" id="start"><div class="wrap hero-grid">
@@ -525,7 +527,7 @@ Concrétiser les projets.</h2><p class="intro" data-foriva-field="services_intro
 <article class="service"><span class="num" data-foriva-field="service4_label">Renfort temporaire</span><h3 data-foriva-field="service4_title">Assurer la continuité</h3><p data-foriva-field="service4_text">Participer aux travaux opérationnels lors d’une surcharge, d’une absence, d’un congé prolongé ou de nouvelles tâches. Nous épaulons les responsables en place et contribuons à la continuité des activités et des projets.</p></article>
 <article class="service"><span class="num" data-foriva-field="service5_label">Transmission des connaissances</span><h3 data-foriva-field="service5_title">Développer les compétences</h3><p data-foriva-field="service5_text">Transmettre les connaissances à partir de tâches réelles, accompagner la prise en main et former les collaborateurs. Nous documentons les méthodes et préparons la poursuite autonome des activités.</p></article>
 <article class="service"><span class="num" data-foriva-field="service6_label">Branche et secteur public</span><h3 data-foriva-field="service6_title">Faire progresser les travaux communs</h3><p data-foriva-field="service6_text">Soutenir les associations et les institutions publiques dans leurs projets, groupes de travail et initiatives énergétiques. Nous préparons les bases de travail, coordonnons les intervenants et contribuons à la mise en œuvre.</p></article></div></div></section>
-<div class="landscape-band"><div class="wrap"><img src="assets/gletscher.jpg" alt="Glacier, lac de montagne et paysage alpin" width="2048" height="1336" loading="lazy" decoding="async"></div></div>
+<div class="landscape-band"><div class="wrap"><img src="wallis.jpg" alt="Glacier, lac de montagne et paysage alpin" width="2048" height="1336" loading="lazy" decoding="async"></div></div>
 <section class="audience" id="fuer-wen"><div class="wrap"><div class="section-tag" data-foriva-field="audience_tag">Nos interlocuteurs</div><h2 data-foriva-field="audience_title">Proches du secteur.
 Une vision d’ensemble.</h2><figure class="audience-photo"><img src="assets/bergsee.jpg" alt="Lac de montagne dans un paysage alpin ouvert" width="2048" height="1254" loading="lazy" decoding="async"></figure><div class="audience-grid"><article><h3 data-foriva-field="audience1_title">Fournisseurs d’énergie et producteurs d’électricité</h3><p data-foriva-field="audience1_text">Sociétés de production, services industriels et autres fournisseurs : soutien aux projets de production, à la gestion énergétique, à la commercialisation et aux nouvelles tâches opérationnelles.</p></article>
 <article><h3 data-foriva-field="audience2_title">Associations et organisations de branche</h3><p data-foriva-field="audience2_text">Accompagner les projets et groupes de travail, coordonner la collaboration et soutenir les membres par des outils pratiques et des formations.</p></article>
